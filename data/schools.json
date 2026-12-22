@@ -5284,7 +5284,7 @@
   "referenceYear": "2026/2027",
   "targetYear": "2027/2028",
   "monitoring": {
-    "lastRunAt": "2026-12-21T15:00:49+00:00",
+    "lastRunAt": "2026-12-22T13:54:25+00:00",
     "sources": {
       "XI": {
         "status": "ok",
@@ -5329,7 +5329,7 @@
             "https://www.kuratorium.lodz.pl/szkoly-i-organy-prowadzace/rekrutacja-do-szkol/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5346,7 +5346,7 @@
           "Symbol oddziału"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5370,7 +5370,7 @@
           "Przedmioty uwzględniane w procesie rekrutacji: język polski, matematyka, język angielski, historia lub WOS lub geografia"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5387,7 +5387,7 @@
           "W roku szkolnym 2026/2027 proponujemy naukę w sześciu klasach"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null,
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -5440,7 +5440,7 @@
             "https://33lo.pl/strona/klasa-1d"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5470,7 +5470,7 @@
             "https://zseth.edu.lodz.pl/strona/kierunki-ksztalcenia"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5551,7 +5551,7 @@
             "https://zseiu.pl/files/103/szkolny-zestaw-podrecznikow-klasy-v-202627.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-11T23:21:09+00:00"
       },
@@ -5568,27 +5568,30 @@
           "Znamy już szczegóły rozpoczęcia roku szkolnego 2026/27. Klasy I, II i V zapraszamy na godzinę 9:00 na salę gimnastyczną w budynku przy ul.Kilińskiego 159/163, a następnie do sal lekcyjnych z wychowawcami, a klasy III i IV od razu na godzinę 10:00 na spotkanie z wychowawcami. Harmonogram sal znajdziecie w holu..."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
       "T4": {
-        "status": "error",
+        "status": "ok",
         "url": "https://gastronomik.edu.pl/",
         "extractorVersion": 2,
-        "fingerprint": "9525afaedf485cdfb26baa0bc4688714275943c68c221c3e4f5c6af58699f539",
+        "fingerprint": "904c19568b70ce72a809906621f9fb1cedc25d23acdfff6d18806725efdbbf69",
         "lines": [
           "Dnia 5 grudnia 2026 r. ( sobota ) nasi uczniowie wraz z opiekunem (Grzegorz Hećman) aktywnie włączyli się w akcję charytatywną Caritas, zbierając żywność dla osób potrzebujących w sklepie Lidl, w Galerii Łódzkiej. W tym szczególnym, przedświątecznym czasie otwarte serca i bezinteresowna pomoc nabierają wyjątkowego znaczenia. Zebrana żywność została przekazana do Caritas Archidiecezji Łódzkiej dla potrzebujących osób. Dziękuję za pomoc w zbiórce naszym uczniom: Marii Chaban (klasa 1a BS II) i Janowi Suchemu (klasa III b TG).",
           "Główne punkty programu w szkole:",
+          "II etap konkursu odbędzie się 20 marca 2027 r. w Zespole Szkół Gastronomicznych w Łodzi, podczas Dni Otwartych Gastronomika. Finaliści przygotują swoje potrawy w profesjonalnie wyposażonych pracowniach gastronomicznych.",
+          "Serdecznie zapraszamy również całe klasy do udziału w Dniach Otwartych, podczas których będzie można poznać ofertę edukacyjną szkoły i jej zaplecze dydaktyczne.",
+          "Termin nadsyłania zgłoszeń upływa 15 stycznia 2027 r.",
           "W konkursie mogą wziąć udział uczniowie szkół podstawowych klas 6-8 województwa łódzkiego, którzy w wyznaczonym terminie zgłoszą chęć uczestnictwa u organizatora.",
+          "Zapraszamy uczniów klas VII i VIII do udziału w III Wojewódzkim Konkursie Gastronomicznym w języku angielskim „Breakfast Creations”, który łączy pasję kulinarną z nauką języka angielskiego i rozwijaniem kreatywności.",
           "dla szkół podstawowych klas 6-8 w języku polskim",
           "„Moja kariera zaczyna się w Gastronomiku!” – spotkania uczniów klas pierwszych z czwartoklasistami (Julią, Szymonem i Weroniką) dotyczące ścieżki kariery, udziału w konkursach gastronomicznych, budowania kariery już podczas nauki oraz doświadczeń z programu Erasmus+ i projektów „Smaki Gastronomika” oraz „Młodzi z pasją” (współfinansowanych ze środków Europejskiego Funduszu Społecznego Plus w ramach programu Fundusze Europejskie dla Łódzkiego 2021–2027)."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
-        "lastChangedAt": "2026-12-18T12:35:22+00:00",
-        "error": "Strona blokująca odczyt lub zbyt mało treści"
+        "lastChangedAt": "2026-12-22T13:54:25+00:00"
       },
       "T5": {
         "status": "ok",
@@ -5600,7 +5603,7 @@
           "Kultywując szkolne tradycje teatralne klasy drugie wybrały się na spektakl „Inna, księżniczka Burgunda” według dramatu Witolda Gombrowicza wystawiany w Teatrze Arlekin. Podobała nam się forma przedstawienia - maski będące metaforą przyjmowanych w życiu ról, kostiumy, scenografia i fragmenty taneczne. Ciekawa była..."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-11T23:21:09+00:00"
       },
@@ -5625,7 +5628,7 @@
             "https://www.spozywcza.lodz.pl/a/rekrutacja-20212022?eqa=dGV4dD10ZXh0L3RleHQ2JnN1YnBhZ2U9NSZza2dkeWVhcj0yMDI2"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:55+00:00",
         "lastChangedAt": null,
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -5663,7 +5666,7 @@
             "https://www.rzeczoznawcy.com.pl/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00"
       },
@@ -5685,7 +5688,7 @@
             "https://zsp9.pl/wynajem-sali-gimnastycznej/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-21T15:00:49+00:00"
       },
@@ -5716,7 +5719,7 @@
             "https://elektronik.lodz.pl/zsp10-lodz-szkola-podreczniki.html"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:55+00:00",
         "lastChangedAt": null
       },
@@ -5746,7 +5749,7 @@
             "https://sc0487.scooli.pl/rekrutacja"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-11-27T16:34:16+00:00"
       },
@@ -5808,7 +5811,7 @@
             "https://www.zsg-t.pl/index.php/wykaz-podrecznikow-na-rok-szkolny-24_25/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-21T15:00:49+00:00"
       },
@@ -5842,7 +5845,7 @@
             "https://zsb-t.pl/uploads/6242ed5859394/pages/8/content/terminy-rekrutacji-na-2025-2026.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5850,20 +5853,19 @@
         "status": "ok",
         "url": "https://www.zst-i.pl/",
         "extractorVersion": 2,
-        "fingerprint": "1946d49c47a5b23e715bd656f74f8be682707bef67ba1cc002d119ea6a6ff638",
+        "fingerprint": "0fbbce9156fc564538c52d314e6e565eff108dd93188cb1794e1d4bdf0251887",
         "lines": [
           "10 grudnia 2026 roku klasa 2tp, pod opieką pań Agnieszki Borowskiej i Marty Rutkowskiej, odwiedziła Muzeum Papieru i Druku w Łodzi.",
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu.",
           "11 grudnia 2026 roku uczniowie klas 2TI, 2TMM i 3TMM uczestniczyli w wycieczce do Warszawy, która połączyła zwiedzanie stolicy, zdobywanie nowych doświadczeń i wspólne spędzanie czasu.",
           "Nauka nie musi odbywać się wyłącznie w klasie. Prawa fizyki można obserwować i analizować również podczas zabawy.",
           "OFERTA KSZTAŁCENIA:",
-          "Uczniowie klasy czwartej TP uczestniczyli w zajęciach sportowo-integracyjnych w klubie bilardowym.",
           "Zapisy do 8.01.2027!"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
-        "lastChangedAt": "2026-12-18T12:35:22+00:00"
+        "lastChangedAt": "2026-12-22T13:54:25+00:00"
       },
       "T18": {
         "status": "ok",
@@ -5877,7 +5879,7 @@
           "Zapraszamy na Dni Otwarte już 12 marca (godz. 16.00-18.00) i 18 kwietnia 2026 (godz.10.00-13.00). Wydarzenie takie ma charakter mini-warsztatów przybliżających poszczególne zawody, których kształcenie odbywa się w Szkole: - technik grafiki i poligrafii cyfrowej, - technik reklamy, - technik procesów drukowania...."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5905,7 +5907,7 @@
             "https://cez.lodz.pl/wp-content/uploads/2026/02/Szkola-rekrutacjaprezentacja2026.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00"
       },
@@ -5913,7 +5915,7 @@
         "status": "error",
         "url": "https://warecka.edu.pl/szkola-nabor/",
         "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "T21": {
         "status": "ok",
@@ -5931,7 +5933,7 @@
             "https://rzemioslolodz.edu.pl/rozpoczecie-roku-szkolnego-2026-2027/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5974,7 +5976,7 @@
             "https://zssim.pl/index.php/rekrutacja/kryteria-rekrutacji"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:34:04+00:00",
         "lastChangedAt": null
       },
@@ -5999,7 +6001,7 @@
           "We wszystkich klasach możliwa jest współpraca"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": "2026-12-16T17:07:23+00:00"
       },
@@ -6012,7 +6014,7 @@
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6034,7 +6036,7 @@
             "https://trzecieliceum.pl/?p=7111"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6047,7 +6049,7 @@
           "Oferta edukacyjna"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6094,7 +6096,7 @@
             "https://www.lo6.szkoly.lodz.pl/news/?gtnid=253"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00",
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -6190,7 +6192,7 @@
             "https://8lolodz.edupage.org/a/oferta-edukacyjna-na-rok-20262027?eqa=dGV4dD10ZXh0L3RleHQxMTImc3VicGFnZT0zJnNrZ2R5ZWFyPTIwMjY%3D"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null,
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -6199,16 +6201,15 @@
         "status": "ok",
         "url": "https://www.dziewiatka.edu.pl",
         "extractorVersion": 2,
-        "fingerprint": "5d4692e6167d269ceffcc32763e11e68243f068d124a108236ba92315395037a",
+        "fingerprint": "5e3e680503de10720e2e8485db924f732847c5d7b81449e6bff2b25a42a6d8e7",
         "lines": [
           "21 października klasa 1D wzięła udział w wyjątkowych zajęciach w ramach Edukacji dla Bezpieczeństwa! Pod opieką prof. Violetty Kruk oraz prof. Anety Stolarczyk nasi uczniowie",
-          "Dziś, w Dniu Edukacji Narodowej, w naszym liceum odbyło się uroczyste ślubowanie uczniów klas pierwszych. Nasi pierwszoklasiści zaprezentowali swoje talenty muzyczne, a przygotowany występ stał",
           "We wtorek, 10 listopada, punktualnie o godz. 11.11, w sali gimnastycznej IX LO rozbrzmiał „Mazurek Dąbrowskiego”. Młodzież i nauczyciele Dziewiątki włączyli się w ogólnopolską akcję"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
-        "lastChangedAt": "2026-12-12T22:00:32+00:00"
+        "lastChangedAt": "2026-12-22T13:54:25+00:00"
       },
       "XII": {
         "status": "ok",
@@ -6242,7 +6243,7 @@
             "https://lo12lodz.wikom.pl/strona/profile-klas-oczami-rodzica"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6305,7 +6306,7 @@
             "https://13lo.edu.pl/uploads/603304c92c4e7/pages/4/content/Podr__czniki_2026_2027.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6356,7 +6357,7 @@
             "https://cloud-c.edupage.org/cloud/KWESTIONARIUSZ_OSOBOWY_1d_26_27.pdf?z%3ASZYuXaJFKIBmgZJQghg53hwJC4eG7SRtKj6e%2Fc1dbTzgkZvmbRQD5Bu36zWouLm%2Bpgi7tm9PSWGhwv00U1ZRRQ%3D%3D"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null,
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -6383,7 +6384,7 @@
             "https://liceum18lodz.edupage.org/news/?gtnid=290"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": "2026-12-13T21:25:18+00:00",
         "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -6400,7 +6401,7 @@
           "bogata oferta wycieczek tematycznych"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6422,7 +6423,7 @@
             "https://lo21lodz.pl/wpis/immatrykulacja-uczniow-klas-pierwszych/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6443,7 +6444,7 @@
             "https://www.lo25.pl/rekrutacja"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-21T15:00:49+00:00"
       },
@@ -6451,34 +6452,34 @@
         "status": "error",
         "url": "https://www.bytnarowka.pl",
         "error": "<urlopen error [Errno 101] Network is unreachable>",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "XXX": {
         "status": "ok",
         "url": "https://www.liceumnasowinskiego.pl",
         "extractorVersion": 2,
-        "fingerprint": "9e96cb16489ac188e7dda7ffac6e5d766b751992b686ac7d0a1a431c2fd4f822",
+        "fingerprint": "313dd7c59cab22cd74c9cb74184692804795f971d3ab7fd2562a2d91d7563fba",
         "lines": [
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu.",
           "By poczuć ducha nadchodzących świąt klasy 3G i 1E pojechały do Wrocławia na Jarmark Bożonarodzeniowy. Misja zakończyła się pełnym sukcesem, choć po drodze nie brakowało wyzwań logistycznych na miarę fabryki Świętego Mikołaja. Ducha świąt odnaleźliśmy bez większego problemu – głównie w długich kolejkach po gorącą...",
           "Chemia w praktyce – uczniowie klasy 3p na Politechnice Łódzkiej Uczniowie klasy 3p uczestniczyli w wyjątkowych zajęciach laboratoryjnych na Wydziale Chemicznym Politechniki Łódzkiej. Podczas spotkania mieli okazję poznać nowoczesną pracownię laboratoryjną oraz przekonać się, jak wygląda praca chemika w...",
           "Jak świadomie chronić swój wizerunek w sieci? Jak odróżniać prawdę od fałszu i nie dać się zmanipulować w świecie sztucznej inteligencji? Uczniowie klasy 1e wzięli udział w warsztatach prowadzonych przez prawniczki, podczas których zgłębiali temat ochrony wizerunku, odpowiedzialności za publikowane treści oraz...",
-          "Nasza \"Trzydziestka\" bierze udział w projekcie Łódzkie Szkoły dla Klimatu! Już 8.12 uczniowie klasy 1e rozpoczną warsztaty ze specjalistami przygotowujące do wdrożenia ekologicznych działań na rzecz klimatu. Wyniki ich pracy poznamy w kwietniu! Do dzieła 1e!",
           "Szkoła to nie tylko sprawdziany, kartkówki i nauka do matury! Równie ważne są wspólne chwile, budowanie relacji i dobra zabawa poza szkolnymi ławkami. Dlatego klasy 1p i 3p zamieniły ostatnio podręczniki na kule do kręgli! Było mnóstwo śmiechu, zdrowej rywalizacji i głośnego kibicowania (nie tylko przy każdym...",
           "Uczniowie klasy 1e w ostatnich dniach uczyli się w praktyce! 18.11 dowiedzieli się jak wielkie znaczenie ma GIS, biorąc udział w GIDday 2026, natomiast 24.11 wzięli udział w spacerze edukacyjnym i zwiedzaniu Muzeum Miasta Łodzi, bo nie od dziś wiadomo, że wiedza zdobyta przez doświadczanie jej zostaje z nami na zawsze!",
+          "Uczniowie klasy 1h rozszerzający historię uczestniczyli w sesji popularyzatorskiej „800-lecie sprowadzenia Zakonu Krzyżackiego przez Konrada Mazowieckiego\", organizowaną przez Instytut Historii Uniwersytetu Łódzkiego. Była to świetna okazja do poszerzenia wiedzy z danego tematu oraz zapoznanie z możliwościami jakie...",
           "Uczniowie klasy 2G wzięli udział w warsztatach przyrodniczo-geograficznych w Palmiarni. Podczas zajęć mieli okazję poznać niezwykłą roślinność charakterystyczną dla trzech stref klimatycznych: równikowej, zwrotnikowej i podzwrotnikowej. Z bliska przyjrzeli się m.in. bananowcom, palmom, kakaowcom, kawowcom oraz wielu...",
           "Z dumą informujemy, że Krystyna Bartczak, uczennica klasy 4EP, oficjalnie objęła mandat radnej w Młodzieżowa Rada Miejska w Łodzi To wyjątkowe wyróżnienie, ale także szansa na aktywne działanie na rzecz młodzieży, reprezentowanie jej potrzeb i pomysłów oraz współtworzenie inicjatyw ważnych dla naszego miasta...",
-          "Zobacz wszystkie newsy z kategorii: Wydarzenia 2026/2027 (51)"
+          "Zobacz wszystkie newsy z kategorii: Wydarzenia 2026/2027 (52)"
         ],
         "links": [
           [
-            "Zobacz wszystkie newsy z kategorii: Wydarzenia 2026/2027 (51)",
+            "Zobacz wszystkie newsy z kategorii: Wydarzenia 2026/2027 (52)",
             "https://liceumnasowinskiego.pl/kategoria/wydarzenia-2026-2027"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
-        "lastChangedAt": "2026-12-21T15:00:49+00:00"
+        "lastChangedAt": "2026-12-22T13:54:25+00:00"
       },
       "XXXI": {
         "status": "ok",
@@ -6497,7 +6498,7 @@
           "Ślubowanie klas pierwszych i Dzień Komisji Edukacji Narodowej"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00"
       },
@@ -6513,7 +6514,7 @@
           "Oferta edukacyjna - Liceum Ogólnoksztalcące nr 34"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6535,7 +6536,7 @@
             "https://lo42lodz.pl/kategoria/rok-szkolny-2026-2027"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6552,7 +6553,7 @@
           "Symbol oddziału"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6580,7 +6581,7 @@
             "https://www.47lo.pl/pdf/podrecz_26_27.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6606,7 +6607,7 @@
             "https://lo32lodz.pl/wp-content/uploads/2026/01/ulotki-26-27.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6619,7 +6620,7 @@
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6637,7 +6638,7 @@
             "https://lodz-lotech.spsk.pl/rekrutacja/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -6645,7 +6646,7 @@
         "status": "error",
         "url": "https://liceum.p.lodz.pl/",
         "error": "Strona blokująca odczyt lub zbyt mało treści",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "LUL": {
         "status": "ok",
@@ -6692,7 +6693,7 @@
             "https://www.liceum.uni.lodz.pl/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-15T01:28:16+00:00"
       },
@@ -6720,7 +6721,7 @@
           "świadectwo ukończenia klasy 7 SP (oryginał zwrócimy po wykonaniu kopii)"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -6738,7 +6739,7 @@
             "https://www.gov.pl/web/plastyklodz/rekrutacja"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-21T15:00:49+00:00"
       },
@@ -6758,7 +6759,7 @@
             "https://plastyk.sei.edu.pl/rekrutacja/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-04T14:44:03+00:00"
       },
@@ -6789,7 +6790,7 @@
             "https://szkolasrednia.teb.pl/aktualnosci/d/wykaz-podrecznikow-2026-2027-2/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00"
       },
@@ -6990,7 +6991,7 @@
             "https://www.cosinus.pl/zapisy-on-line"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -7014,7 +7015,7 @@
             "https://sosw1.szkoly.lodz.pl/punkt-konsulatcyjny/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-19T11:56:32+00:00"
       },
@@ -7027,7 +7028,7 @@
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7043,7 +7044,7 @@
           "Te pliki cookie i skrypty mogą być ustawione poprzez naszą stronę przez zewnętrzne usługi hostingu wideo, takie jak YouTube lub Vimeo. Mogą być używane do dostarczania treści wideo na naszej stronie internetowej. Jest możliwe, aby dostawca wideo mógł stworzyć profil Twoich zainteresowań i pokazać Ci odpowiednie reklamy na tej lub innych stronach internetowych. Nie przechowują bezpośrednio danych osobowych, ale opierają się na unikalnym identyfikowaniu przeglądarki i urządzenia internetowego. Jeśli nie zezwolisz na te pliki cookie lub skrypty, możliwe jest, że osadzone wideo nie będzie działać zgodnie z oczekiwaniami."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7057,7 +7058,7 @@
           "Rok szkolny 2027/28"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-11-29T15:28:33+00:00"
       },
@@ -7081,7 +7082,7 @@
             "https://www.akademickielo.com.pl/sandra-II-miejsce"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-11-30T19:01:59+00:00"
       },
@@ -7106,7 +7107,7 @@
             "https://www.szkolybernardynskie.pl/product/edukido"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-08T18:12:56+00:00"
       },
@@ -7114,9 +7115,8 @@
         "status": "ok",
         "url": "https://www.katolik.edu.pl/",
         "extractorVersion": 2,
-        "fingerprint": "289b50ee9c35a76a50270c56ad67b48ca110b7b3a875131a27a178805ecf6baa",
+        "fingerprint": "8b663fb7867e92c081ad71ba48c8f0117d4fa2e3a603ab096553763de113e2b7",
         "lines": [
-          "Ogromne gratulacje dla Nikoli Korzeniowskiej, uczennicy klasy 3 LO, za wejście do II etapu Olimpiady Znajomości Afryki.",
           "Uczniowie klas 4a, 5a i 5b mieli okazję uczestniczyć w wyjątkowych warsztatach w Teatrze Wielkim. Czterogodzinny pobyt za kulisami pozwolił im zajrzeć w świat teatru z zupełnie innej niż dotychczas…",
           "sprawdź ofertę",
           "zobacz naszą ofertę zajęć pozalekcyjnych"
@@ -7131,9 +7131,9 @@
             "https://katolik.edu.pl/szkola-podstawowa/kola-zainteresowan"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
-        "lastChangedAt": "2026-12-12T22:00:32+00:00"
+        "lastChangedAt": "2026-12-22T13:54:25+00:00"
       },
       "LGKJ": {
         "status": "ok",
@@ -7168,7 +7168,7 @@
             "http://szkolypilsudskiego.edu.pl/klasa-z-jezykiem-polskim-dla-obcokrajowcow/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7189,7 +7189,7 @@
           "„Przeniesienie syna do Kokoro to była najlepsza decyzja. W poprzedniej szkole był tylko numerem w dzienniku, tutaj czuje się ważny i zauważony. Kameralne klasy i stałe wsparcie psychologa sprawiły, że w końcu uwierzył w siebie. Widzę, że idzie do szkoły z uśmiechem, a to dla mnie bezcenne”"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-16T02:15:06+00:00"
       },
@@ -7209,7 +7209,7 @@
           "przedmioty uwzględniane w procesie rekrutacji: matematyka, geografia, język obcy, język polski"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7251,7 +7251,7 @@
             "https://gitlan.pl/misiaki/atuty/systemip/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null,
         "error": "<urlopen error [Errno -2] Name or service not known>"
@@ -7283,7 +7283,7 @@
           "Zdobywasz punkty"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": "2026-12-08T18:12:56+00:00"
       },
@@ -7301,7 +7301,7 @@
             "http://lodz.sei.edu.pl/rekrutacja-liceum/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7502,7 +7502,7 @@
             "https://www.cosinus.pl/zapisy-on-line"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -7510,7 +7510,7 @@
         "status": "error",
         "url": "https://www.mikron.edu.pl/",
         "error": "Brak czytelnej treści o ofercie/rekrutacji",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "LEIS": {
         "status": "ok",
@@ -7538,7 +7538,7 @@
             "https://msms.eu/oferta-szkoly/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7568,7 +7568,7 @@
           "➡️zajęcia profilowe prowadzone przez kierownika obsługi naziemnej PL im.Wł.Reymonta w Łodzi oraz przez pracownika linii lotniczych i centrum szkoleniowego pilotów Bartolini Air"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7603,7 +7603,7 @@
             "https://britishinterschool.pl/wp-content/uploads/2026/05/FSS-2026-2027.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -7629,7 +7629,7 @@
             "https://forms.gle/QcTn8nB9PpE8VJh79"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7637,7 +7637,7 @@
         "status": "not_configured",
         "url": null,
         "error": "Brak zweryfikowanej oficjalnej strony szkoły do monitorowania",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "LLYK": {
         "status": "ok",
@@ -7656,7 +7656,7 @@
             "https://www.lykeion.edu.pl/debata-oksfordzka-klas-iv-2"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-17T12:55:03+00:00"
       },
@@ -7664,13 +7664,13 @@
         "status": "error",
         "url": "https://smslodz.pl/",
         "error": "Brak czytelnej treści o ofercie/rekrutacji",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "LGOR": {
         "status": "error",
         "url": "https://szkolagortata.pl/",
         "error": "Brak czytelnej treści o ofercie/rekrutacji",
-        "checkedAt": "2026-12-21T15:00:49+00:00"
+        "checkedAt": "2026-12-22T13:54:25+00:00"
       },
       "TSAL": {
         "status": "ok",
@@ -7726,7 +7726,7 @@
             "https://szkolyrzemiosl.edu.pl/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7748,7 +7748,7 @@
             "https://lodz-lotech.spsk.pl/rekrutacja/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7761,7 +7761,7 @@
           "10. Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7785,7 +7785,7 @@
             "https://sosw1.szkoly.lodz.pl/punkt-konsulatcyjny/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-19T11:56:32+00:00"
       },
@@ -7801,7 +7801,7 @@
           "Te pliki cookie i skrypty mogą być ustawione poprzez naszą stronę przez zewnętrzne usługi hostingu wideo, takie jak YouTube lub Vimeo. Mogą być używane do dostarczania treści wideo na naszej stronie internetowej. Jest możliwe, aby dostawca wideo mógł stworzyć profil Twoich zainteresowań i pokazać Ci odpowiednie reklamy na tej lub innych stronach internetowych. Nie przechowują bezpośrednio danych osobowych, ale opierają się na unikalnym identyfikowaniu przeglądarki i urządzenia internetowego. Jeśli nie zezwolisz na te pliki cookie lub skrypty, możliwe jest, że osadzone wideo nie będzie działać zgodnie z oczekiwaniami."
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7815,7 +7815,7 @@
           "Rok szkolny 2027/28"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-11-29T15:28:33+00:00"
       },
@@ -7849,7 +7849,7 @@
             "https://technikumlodz.pl/rekrutacja"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -7881,7 +7881,7 @@
             "https://technikum.io/uroczyste-slubowanie-klas-pierwszych-tair/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-21T15:00:49+00:00"
       },
@@ -8082,7 +8082,7 @@
             "https://www.cosinus.pl/zapisy-on-line"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:53:54+00:00",
         "lastChangedAt": null
       },
@@ -8095,7 +8095,7 @@
           "Max. 15 osób w klasie"
         ],
         "links": [],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-11-24T17:37:18+00:00"
       },
@@ -8141,7 +8141,7 @@
             "https://anagra.pl/zapisz-sie/"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": null
       },
@@ -8166,12 +8166,52 @@
             "https://szkolasrednia.teb.pl/wp-content/uploads/2025/11/HARMONOGRAM-REKRUTACJI.pdf"
           ]
         ],
-        "checkedAt": "2026-12-21T15:00:49+00:00",
+        "checkedAt": "2026-12-22T13:54:25+00:00",
         "baselineAt": "2026-11-23T14:51:10+00:00",
         "lastChangedAt": "2026-12-18T12:35:22+00:00"
       }
     },
     "updates": [
+      {
+        "id": "T4-2026-12-22T13:54:25+00:00",
+        "school": "T4",
+        "detectedAt": "2026-12-22T13:54:25+00:00",
+        "url": "https://gastronomik.edu.pl/",
+        "excerpt": "Termin nadsyłania zgłoszeń upływa 15 stycznia 2027 r. II etap konkursu odbędzie się 20 marca 2027 r. w Zespole Szkół Gastronomicznych w Łodzi, podczas Dni Otwartych Gastronomika. Finaliści przygotują swoje potrawy w profesjonalnie wyposażonych pracowniach gastronomicznych. Serdecznie zapraszamy również całe klasy do udziału w Dniach Otwartych, podczas których będzie można poznać ofertę edukacyjną szkoły i jej zaplecze dydaktyczne. Zapraszamy uczniów klas VII i VIII do udziału w III Wojewódzkim Konkursie Gastronomicznym w języku angielskim „Breakfast Creations”, który łączy pasję kulinarną z na",
+        "status": "needs_review"
+      },
+      {
+        "id": "T17-2026-12-22T13:54:25+00:00",
+        "school": "T17",
+        "detectedAt": "2026-12-22T13:54:25+00:00",
+        "url": "https://www.zst-i.pl/",
+        "excerpt": "Usunięto lub zmieniono fragmenty informacji o rekrutacji albo odnośniki do oferty.",
+        "status": "needs_review"
+      },
+      {
+        "id": "IX-2026-12-22T13:54:25+00:00",
+        "school": "IX",
+        "detectedAt": "2026-12-22T13:54:25+00:00",
+        "url": "https://www.dziewiatka.edu.pl",
+        "excerpt": "Usunięto lub zmieniono fragmenty informacji o rekrutacji albo odnośniki do oferty.",
+        "status": "needs_review"
+      },
+      {
+        "id": "XXX-2026-12-22T13:54:25+00:00",
+        "school": "XXX",
+        "detectedAt": "2026-12-22T13:54:25+00:00",
+        "url": "https://www.liceumnasowinskiego.pl",
+        "excerpt": "Zobacz wszystkie newsy z kategorii: Wydarzenia 2026/2027 (52) Uczniowie klasy 1h rozszerzający historię uczestniczyli w sesji popularyzatorskiej „800-lecie sprowadzenia Zakonu Krzyżackiego przez Konrada Mazowieckiego\", organizowaną przez Instytut Historii Uniwersytetu Łódzkiego. Była to świetna okazja do poszerzenia wiedzy z danego tematu oraz zapoznanie z możliwościami jakie...",
+        "status": "needs_review"
+      },
+      {
+        "id": "LKAT-2026-12-22T13:54:25+00:00",
+        "school": "LKAT",
+        "detectedAt": "2026-12-22T13:54:25+00:00",
+        "url": "https://www.katolik.edu.pl/",
+        "excerpt": "Usunięto lub zmieniono fragmenty informacji o rekrutacji albo odnośniki do oferty.",
+        "status": "needs_review"
+      },
       {
         "id": "T9-2026-12-21T15:00:49+00:00",
         "school": "T9",
